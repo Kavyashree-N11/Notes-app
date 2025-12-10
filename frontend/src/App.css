@@ -1,0 +1,48 @@
+/* 1. Global Reset & Fonts */
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+body { background-color: #0f172a; color: #f8fafc; min-height: 100vh; }
+
+/* 2. Containers */
+.container { max-width: 900px; margin: 0 auto; padding: 20px; }
+.auth-container { display: flex; justify-content: center; align-items: center; min-height: 100vh; padding: 20px; }
+
+/* 3. Header */
+.header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; border-bottom: 1px solid #334155; padding-bottom: 15px; }
+.header h1 { color: #818cf8; font-size: 1.8rem; }
+
+/* 4. Auth Cards (Login/Register) */
+.auth-card { background: #1e293b; padding: 30px; border-radius: 12px; width: 100%; max-width: 400px; box-shadow: 0 10px 25px rgba(0,0,0,0.5); text-align: center; }
+.auth-form { display: flex; flex-direction: column; gap: 15px; margin-top: 20px; }
+.auth-switch { margin-top: 15px; color: #94a3b8; font-size: 0.9rem; }
+.auth-switch a { color: #818cf8; text-decoration: none; }
+
+/* 5. Inputs & Buttons */
+input, textarea { width: 100%; padding: 12px; border-radius: 8px; border: 1px solid #475569; background: #334155; color: white; outline: none; font-size: 1rem; }
+input:focus, textarea:focus { border-color: #818cf8; }
+
+.btn-primary { background: #6366f1; color: white; border: none; padding: 12px; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 1rem; transition: background 0.2s; }
+.btn-primary:hover { background: #4f46e5; }
+.btn-secondary { background: transparent; border: 1px solid #475569; color: #cbd5e1; padding: 8px 16px; border-radius: 6px; cursor: pointer; }
+
+/* 6. Dashboard Inputs */
+.input-group { background: #1e293b; padding: 20px; border-radius: 12px; margin-bottom: 30px; display: flex; flex-direction: column; gap: 15px; box-shadow: 0 4px 6px rgba(0,0,0,0.2); }
+
+/* 7. Notes Grid & Cards */
+.notes-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+
+.note-card { background: #1e293b; padding: 20px; border-radius: 10px; border: 1px solid #334155; position: relative; transition: transform 0.2s; min-height: 150px; }
+.note-card:hover { transform: translateY(-5px); border-color: #6366f1; }
+.note-card h3 { color: #f8fafc; margin-bottom: 10px; padding-right: 60px; word-wrap: break-word; }
+.note-card p { color: #94a3b8; line-height: 1.5; white-space: pre-wrap; word-wrap: break-word; }
+
+/* 8. Action Buttons (Icons) */
+.note-actions { position: absolute; top: 15px; right: 15px; display: flex; gap: 8px; }
+.icon-btn { background: #334155; border: none; color: #cbd5e1; padding: 8px; border-radius: 50%; cursor: pointer; display: flex; align-items: center; justify-content: center; transition: 0.2s; }
+.icon-btn:hover { background: #475569; color: white; }
+.icon-btn.delete:hover { background: #ef4444; color: white; }
+
+/* 9. Responsive adjustments */
+@media (max-width: 600px) {
+  .notes-grid { grid-template-columns: 1fr; } /* 1 column on mobile */
+  .container { padding: 15px; }
+}
